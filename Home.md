@@ -6,4 +6,10 @@ Here one can find some notes about the development of this project.
 * WebdriverIO is made to run in a node.js environment and not in a "browser". Webpack can't handle it, so I must look for alternatives. A legit approach would be, to start a node child process, which handles so called resource files. These files can be considered as the communication layer to selenium-grid.
 * Using Selenium version 3.9.1 you must not specify the crome webdriver.
 * content script bundling via webpack
-* communication between webview and parent via electrons ipcRenderer
+* communication between webview and parent via electrons ipcRenderer and webviews preload script attribute
+
+## Click Event Data Structure
+* **selector**: css selector string of last selected element
+
+## Key Event Data Structure
+* **keycode**: keycode of last pressed key 
