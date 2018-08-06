@@ -7,9 +7,4 @@ Here one can find some notes about the development of this project.
 * Using Selenium version 3.9.1 you must not specify the crome webdriver.
 * content script bundling via webpack
 * communication between webview and parent via electrons ipcRenderer and webviews preload script attribute
-
-## Click Event Data Structure
-* **selector**: css selector string of last selected element
-
-## Key Event Data Structure
-* **keycode**: keycode of last pressed key 
+* Selenium-Webdriver Js instead of Webdriver IO
