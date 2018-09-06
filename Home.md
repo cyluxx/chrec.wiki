@@ -8,3 +8,6 @@ Here one can find some notes about the development of this project.
 * content script bundling via webpack
 * communication between webview and parent via electrons ipcRenderer and webviews preload script attribute
 * Selenium-Webdriver Js instead of Webdriver IO
+* Webview preload script instead of content scripts
+* Do I have to read/write Screenshots from filesystem?
+* how to handle path, package, fs issues?
