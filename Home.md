@@ -12,7 +12,7 @@ Here one can find some notes about the development of this project.
 * Do I have to read/write Screenshots from filesystem?
 * how to handle path, package, fs issues?
 
-## Css Libraries
+## Css generator Libraries
 * [CSS Selector Generator](https://github.com/fczbkk/css-selector-generator)
 * [finder](https://github.com/antonmedv/finder)
 * [getQuerySelector](https://github.com/thomaspeklak/get-query-selector)
