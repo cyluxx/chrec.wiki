@@ -11,3 +11,10 @@ Here one can find some notes about the development of this project.
 * Webview preload script instead of content scripts
 * Do I have to read/write Screenshots from filesystem?
 * how to handle path, package, fs issues?
+
+## Css Libraries
+* [CSS Selector Generator](https://github.com/fczbkk/css-selector-generator)
+* [finder](https://github.com/antonmedv/finder)
+* [getQuerySelector](https://github.com/thomaspeklak/get-query-selector)
+* [optimal select](https://github.com/Autarc/optimal-select)
+* [selector-query](https://github.com/olivierrr/selector-query)
