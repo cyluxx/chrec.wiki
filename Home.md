@@ -11,8 +11,9 @@ Here one can find some notes about the development of this project.
 * Webview preload script instead of content scripts
 * Do I have to read/write Screenshots from filesystem?
 * how to handle path, package, fs issues?
+* Whole page screenshots vs section screenshots
 
-## Css generator Libraries
+## Css generator libraries
 * [CSS Selector Generator](https://github.com/fczbkk/css-selector-generator)
 * [finder](https://github.com/antonmedv/finder)
 * [getQuerySelector](https://github.com/thomaspeklak/get-query-selector)
