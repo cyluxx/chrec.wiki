@@ -19,3 +19,12 @@ Here one can find some notes about the development of this project.
 * [getQuerySelector](https://github.com/thomaspeklak/get-query-selector)
 * [optimal select](https://github.com/Autarc/optimal-select)
 * [selector-query](https://github.com/olivierrr/selector-query)
+
+## Fragen
+* Forschritt Sekretariat
+* Kooperation mit Materna aufs Deckblatt?
+* Struktur der Arbeit
+* Wann sollte zitiert werden?
+* Wann sollte definiert werden?
+* Tipps zur Literaturrecherche
+* Kolloquiumsverteiler - wie komme ich da rein?
