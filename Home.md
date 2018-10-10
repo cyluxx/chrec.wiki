@@ -12,6 +12,7 @@ Here one can find some notes about the development of this project.
 * Do I have to read/write Screenshots from filesystem?
 * how to handle path, package, fs issues?
 * Whole page screenshots vs section screenshots
+* OpenCV fertig gebaut ins repo... TODO: Natives Modul im nachhinein bauen
 
 ## Css generator libraries
 * [CSS Selector Generator](https://github.com/fczbkk/css-selector-generator)
