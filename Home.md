@@ -13,6 +13,7 @@ Here one can find some notes about the development of this project.
 * how to handle path, package, fs issues?
 * Whole page screenshots vs section screenshots
 * OpenCV fertig gebaut ins repo... TODO: Natives Modul im nachhinein bauen
+* preBuild opencv causes node heap overflow
 
 ## Css generator libraries
 * [CSS Selector Generator](https://github.com/fczbkk/css-selector-generator)
