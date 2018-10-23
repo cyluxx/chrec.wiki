@@ -22,7 +22,7 @@ Here one can find some notes about the development of this project.
 * [optimal select](https://github.com/Autarc/optimal-select)
 * [selector-query](https://github.com/olivierrr/selector-query)
 
-## Fragen
+## Fragen Teil 1:
 * Forschritt Sekretariat
 * Kooperation mit Materna aufs Deckblatt?
 * Struktur der Arbeit
@@ -30,3 +30,6 @@ Here one can find some notes about the development of this project.
 * Wann sollte definiert werden?
 * Tipps zur Literaturrecherche
 * Kolloquiumsverteiler - wie komme ich da rein?
+
+## Fragen Teil 2:
+* Robula+ Copyright issues?
