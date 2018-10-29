@@ -14,6 +14,7 @@ Here one can find some notes about the development of this project.
 * Whole page screenshots vs section screenshots
 * OpenCV fertig gebaut ins repo... TODO: Natives Modul im nachhinein bauen
 * preBuild opencv causes node heap overflow
+* Output preload scripts?
 
 ## Css generator libraries
 * [CSS Selector Generator](https://github.com/fczbkk/css-selector-generator)
@@ -21,7 +22,6 @@ Here one can find some notes about the development of this project.
 * [getQuerySelector](https://github.com/thomaspeklak/get-query-selector)
 * [optimal select](https://github.com/Autarc/optimal-select)
 * [selector-query](https://github.com/olivierrr/selector-query)
-* Output preload scripts?
 
 ## Fragen Teil 1:
 * Forschritt Sekretariat
