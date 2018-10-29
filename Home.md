@@ -21,6 +21,7 @@ Here one can find some notes about the development of this project.
 * [getQuerySelector](https://github.com/thomaspeklak/get-query-selector)
 * [optimal select](https://github.com/Autarc/optimal-select)
 * [selector-query](https://github.com/olivierrr/selector-query)
+* Output preload scripts?
 
 ## Fragen Teil 1:
 * Forschritt Sekretariat
