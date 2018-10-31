@@ -38,3 +38,4 @@ Here one can find some notes about the development of this project.
 * welche HtmlElemente soll ich als Referenz für BoundingBox Transposition verwenden
 * Sequence neu Aufnehmen oder Action?
 * xpath Ausdruck das non plus ultra?
+* False Positives?
