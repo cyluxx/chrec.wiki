@@ -39,3 +39,6 @@ Here one can find some notes about the development of this project.
 * Sequence neu Aufnehmen oder Action?
 * xpath Ausdruck das non plus ultra?
 * False Positives?
+
+## Vergleichbare Tools zur Evaluation
+* http://toolsqa.com/silk-webdriver/silk-webdriver-tutorial/
