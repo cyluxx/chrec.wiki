@@ -42,3 +42,7 @@ Here one can find some notes about the development of this project.
 
 ## Vergleichbare Tools zur Evaluation
 * http://toolsqa.com/silk-webdriver/silk-webdriver-tutorial/
+
+## Fragen Reko 3:
+* Welche Lizenz für ChRec?
+* Was ist mit dem Verteiler?
