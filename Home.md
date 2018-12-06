@@ -46,3 +46,4 @@ Here one can find some notes about the development of this project.
 ## Fragen Reko 3:
 * Welche Lizenz für ChRec?
 * Was ist mit dem Verteiler?
+* Warum sind Selektoren Generell so instabil (Lektüre)
