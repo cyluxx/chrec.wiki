@@ -47,3 +47,5 @@ Here one can find some notes about the development of this project.
 * Welche Lizenz für ChRec?
 * Was ist mit dem Verteiler?
 * Warum sind Selektoren Generell so instabil (Lektüre)
+* Wie generiere ich Selenium Java Code genau?
+* Wie soll die ALEX integration aussehen?
