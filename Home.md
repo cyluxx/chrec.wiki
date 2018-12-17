@@ -49,3 +49,5 @@ Here one can find some notes about the development of this project.
 * Warum sind Selektoren Generell so instabil (Lektüre)
 * Wie generiere ich Selenium Java Code genau?
 * Wie soll die ALEX integration aussehen?
+
+https://choosealicense.com/
