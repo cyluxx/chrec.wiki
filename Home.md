@@ -51,3 +51,6 @@ Here one can find some notes about the development of this project.
 * Wie soll die ALEX integration aussehen?
 
 https://choosealicense.com/
+
+## Evaluation
+* Element not visible Error
