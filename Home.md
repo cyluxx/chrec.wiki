@@ -54,3 +54,4 @@ https://choosealicense.com/
 
 ## Evaluation
 * Element not visible Error
+* Some Selectors are not found weil Seite noch nicht finished loading
