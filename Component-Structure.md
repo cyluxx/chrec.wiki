@@ -15,9 +15,9 @@ App
 |   |       |   └── EditableHtmlElementActionInfo
 |   |       └── SequenceInfoSidebar
 |   └── Quickbar
-├── Record
+├── RecordSequence
 |   └── RecordSidebar
-└── ReRecord
+└── ReRecordSequence
 |   └── ReRecordSidebar
 └── Settings
     ├── GeneralSettings
