@@ -4,22 +4,22 @@ App
 |   ├── BrowserWindow
 |   └── Statusbar
 ├── Home
-|   ├── ActionInfo
-|   ├── BrowserInfo
-|   ├── BrowserInfoSidebar
-|   ├── EditableActionInfo
-|   ├── EditableHtmlElementActionInfo
-|   ├── HtmlElementActionInfo
-|   ├── LocatorInfo
 |   ├── ProjectInfo
-|   ├── Quickbar
-|   ├── SequenceInfo
-|   └── SequenceInfoSidebar
+|   |   └── SequenceInfo
+|   |       ├── BrowserInfo
+|   |       |   ├── ActionInfo
+|   |       |   |   └── HtmlElementActionInfo
+|   |       |   |       └── LocatorInfo
+|   |       |   └── BrowserInfoSidebar
+|   |       ├── EditableActionInfo
+|   |       |   └── EditableHtmlElementActionInfo
+|   |       └── SequenceInfoSidebar
+|   └── Quickbar
 ├── Record
 |   └── RecordSidebar
-├── ReRecord
+└── ReRecord
 |   └── ReRecordSidebar
 └── Settings
-    ├── General
-    └── Webdriver
+    ├── GeneralSettings
+    └── WebdriverSettings
 ```
