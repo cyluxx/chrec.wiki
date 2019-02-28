@@ -6,9 +6,9 @@ App
 |   ├── Project
 |   |   ├── ProjectTestResult
 |   |   └── Sequence
+|   |       ├── Action
 |   |       ├── BrowserTestResult
 |   |       |   └── ActionTestResult
-|   |       ├── Action
 |   |       └── SequenceTestResult
 |   └── Statusbar
 ├── ReRecord
