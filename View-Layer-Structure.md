@@ -7,20 +7,16 @@ App
 |   └── Statusbar
 ├── Home
 |   ├── Project
+|   |   ├── ProjectTestResult
 |   |   └── Sequence
-|   |       ├── Browser
-|   |       |   ├── Action
-|   |       |   |   └── HtmlElementAction
-|   |       |   |       └── Locator
-|   |       |   └── BrowserInfoSidebar
-|   |       ├── EditableAction
-|   |       |   └── EditableHtmlElementAction
-|   |       └── SequenceInfoSidebar
+|   |       ├── BrowserTestResult
+|   |       |   └── ActionTestResult
+|   |       |       └── LocatorTestResult
+|   |       ├── Action
+|   |       └── SequenceTestResult
 |   └── Quickbar
 ├── ReRecord
-|   └── ReRecordSidebar
-└── Record
-|   └── RecordSidebar
+├── Record
 └── Settings
     ├── GeneralSettings
     └── WebdriverSettings
