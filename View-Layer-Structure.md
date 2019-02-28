@@ -2,9 +2,6 @@
 The tree below describes the layout arrangement of the components.
 ```
 App
-├── common
-|   ├── BrowserWindow
-|   └── Statusbar
 ├── Home
 |   ├── Project
 |   |   ├── ProjectTestResult
@@ -14,12 +11,17 @@ App
 |   |       |       └── LocatorTestResult
 |   |       ├── Action
 |   |       └── SequenceTestResult
-|   └── Quickbar
+|   └── Statusbar
 ├── ReRecord
+|   ├── BrowserWindow
+|   └── Statusbar
 ├── Record
+|   ├── BrowserWindow
+|   └── Statusbar
 └── Settings
     ├── GeneralSettings
-    └── WebdriverSettings
+    ├── WebdriverSettings
+    └── Statusbar
 ```
 
 ## App
