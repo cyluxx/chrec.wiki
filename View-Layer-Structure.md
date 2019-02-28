@@ -6,15 +6,15 @@ App
 |   ├── BrowserWindow
 |   └── Statusbar
 ├── Home
-|   ├── ProjectInfo
-|   |   └── SequenceInfo
-|   |       ├── BrowserInfo
-|   |       |   ├── ActionInfo
-|   |       |   |   └── HtmlElementActionInfo
-|   |       |   |       └── LocatorInfo
+|   ├── Project
+|   |   └── Sequence
+|   |       ├── Browser
+|   |       |   ├── Action
+|   |       |   |   └── HtmlElementAction
+|   |       |   |       └── Locator
 |   |       |   └── BrowserInfoSidebar
-|   |       ├── EditableActionInfo
-|   |       |   └── EditableHtmlElementActionInfo
+|   |       ├── EditableAction
+|   |       |   └── EditableHtmlElementAction
 |   |       └── SequenceInfoSidebar
 |   └── Quickbar
 ├── RecordSequence
@@ -35,7 +35,7 @@ Component with simple web browser functions. Records all actions independent fro
 ## Home
 Contains all components to review data of the current project, its recorded sequences and its test results.
 
-## ProjectInfo
+## Project
 Provides functions to create a new sequence. Has links to all recorded sequences of the project.
 
 ## Statusbar
