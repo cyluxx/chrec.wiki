@@ -8,7 +8,6 @@ App
 |   |   └── Sequence
 |   |       ├── BrowserTestResult
 |   |       |   └── ActionTestResult
-|   |       |       └── LocatorTestResult
 |   |       ├── Action
 |   |       └── SequenceTestResult
 |   └── Statusbar
