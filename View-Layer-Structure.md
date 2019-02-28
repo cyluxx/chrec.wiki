@@ -17,10 +17,10 @@ App
 |   |       |   └── EditableHtmlElementAction
 |   |       └── SequenceInfoSidebar
 |   └── Quickbar
-├── RecordSequence
-|   └── RecordSidebar
-└── ReRecordSequence
+├── ReRecord
 |   └── ReRecordSidebar
+└── Record
+|   └── RecordSidebar
 └── Settings
     ├── GeneralSettings
     └── WebdriverSettings
